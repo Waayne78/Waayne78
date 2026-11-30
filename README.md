@@ -31,7 +31,7 @@
 
 **Back & données**
 
-<img src="https://skillicons.dev/icons?i=py,fastapi,php,symfony,nodejs,mongodb&perline=8" alt="back"/>
+<img src="https://skillicons.dev/icons?i=py,fastapi,php,symfony,nodejs,mysql,mongodb&perline=8" alt="back"/>
 
 **Outils & DevOps**
 
