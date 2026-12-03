@@ -112,4 +112,6 @@ Site officiel de l'association Litsa & ses Loulous.
 
 **Un projet, une question, une collaboration ?** N'hésite pas à me contacter 🤝
 
+<a href="mailto:milanemh79@gmail.com"><img src="https://img.shields.io/badge/Me_contacter-milanemh79%40gmail.com-4FD1C5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f2027" alt="Me contacter par e-mail"/></a>
+
 </div>
