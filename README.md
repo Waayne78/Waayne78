@@ -3,7 +3,7 @@
 <img src="./banner.svg" width="100%" alt="Waayne"/>
 
 <a href="https://github.com/Waayne78">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=4FD1C5&center=true&vCenter=true&width=620&lines=React+%C2%B7+TypeScript+%C2%B7+Symfony+%C2%B7+Flutter;Du+besoin+m%C3%A9tier+%C3%A0+l'app+en+production;Web%2C+mobile+et+outils+internes" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=4FD1C5&center=true&vCenter=true&width=620&lines=React+%C2%B7+TypeScript+%C2%B7+Symfony+%C2%B7+Flutter;Python+%C2%B7+FastAPI+%C2%B7+Node.js;Du+besoin+m%C3%A9tier+%C3%A0+l'app+en+production;Web%2C+mobile+et+outils+internes" alt="typing"/>
 </a>
 
 </div>
@@ -60,7 +60,7 @@ API REST complète, tests PHPUnit et Playwright, CI GitHub Actions.
 #### 🌙 [Thabat](https://github.com/Waayne78/thabat)
 Mémorisation du Coran : plan automatique, révisions espacées et progression par maîtrise réelle des versets.
 
-`TypeScript`
+`FastAPI` `Python` `React` `PostgreSQL` `Docker`
 
 *Ce qui est ancré demeure.*
 
