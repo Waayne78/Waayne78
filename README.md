@@ -102,7 +102,7 @@ Site officiel de l'association Litsa & ses Loulous.
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Waayne78&layout=compact&hide_border=true&theme=transparent&title_color=4FD1C5&text_color=8b949e&langs_count=8&hide=c%2B%2B,cmake,swift,c&locale=fr" alt="langages"/>
+<img src="./langs.svg" width="520" alt="Langages les plus utilisés"/>
 
 </div>
 
